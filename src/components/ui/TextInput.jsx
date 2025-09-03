@@ -1,0 +1,9 @@
+import React from 'react'
+export default function TextInput({ label, value, onChange }){
+  return (
+    <label className="block space-y-1 text-sm">
+      <div className="text-xs text-slate-500">{label}</div>
+      <input value={value} onChange={(e) => onChange(e.target.value)} className="w-full rounded-lg border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+    </label>
+  )
+}
